@@ -1,3 +1,5 @@
+![MK-GeoScope — project banner](assets/banner.svg)
+
 # MK GeoScope
 
 **Country Information & Geographic Comparison**
