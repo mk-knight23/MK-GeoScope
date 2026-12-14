@@ -2,35 +2,66 @@
 
 # MK GeoScope
 
-**Country Information & Geographic Comparison**
+**Country explorer & geographic comparison**
 
-Explore 250+ countries with population, languages, currencies. Compare nations side by side.
+Explore 250+ countries with population, languages and currencies — and compare nations side by side.
 
-🔗 **Live**: [https://09-web-geographic-explorer.vercel.app](https://09-web-geographic-explorer.vercel.app)
+**Live:** https://09-web-geographic-explorer.vercel.app
 
-## Tech Stack
+## What it does
 
-React 19, TypeScript, Vite 6, Axios, REST Countries API
+- Browse 250+ countries from the REST Countries API
+- Country detail: population, languages, currencies, region
+- Side-by-side country comparison
+- Client-side search and filtering
+- React Router for deep-linkable country pages
 
-## Getting Started
+## Stack
+
+React 19 · TypeScript · Vite 6 · Axios · React Router · Framer Motion · Tailwind 4
+
+## Getting started
 
 ```bash
 npm install
-npm run dev
+npm run dev        # Vite dev server
+npm run build
+npm run preview
 ```
 
-## Environment Variables
+## Scripts
 
-See `.env.example`.
+| Script | Runs |
+|---|---|
+| `production` | npm run build && npm start |
+| `lint` | eslint . |
+| `dev` | vite |
+| `build` | tsc && vite build |
+| `preview` | vite preview |
+| `type-check` | tsc --noEmit |
+| `test` | vitest run |
+| `test:ui` | vitest --ui |
+| `test:coverage` | vitest run --coverage |
+| `lint:fix` | eslint . --fix |
+| `format` | prettier --write . |
+| `format:check` | prettier --check . |
+| `test:watch` | vitest |
 
-## Contributing
+## Testing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md).
+```bash
+npm test
+npm run test:coverage
+```
+
+## Why this is here
+
+A clean example of external API integration: typed responses, loading and error states, and routing that stays shareable.
 
 ## License
 
-MIT
+MIT — see [LICENSE](LICENSE).
 
 ---
 
-Built with care by **Qazi Musharof** — [Kazi Developer](https://www.mkazi.live)
+Built by **Kazi Musharraf** — [mkazi.live](https://mkazi.live) · [AI engineering portfolio](https://devtools.mkazi.live) · [GitHub](https://github.com/mk-knight23)
